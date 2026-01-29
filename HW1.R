@@ -20,7 +20,25 @@ highPeaks <- data.frame("Name" = Name,
                         "Round Trip Length (mi)" = Length)
 
 #Prompt 3
+#Convert temperatures in Celsius to Fahrenheit
 
+Temp_C <- c(-44, 0, 20, 35)
+
+Temp_F <- (Temp_C *9/5) + 32
+
+
+#Question 1
+#Convert the Elevation from ft to m
+Elev_m <- Elev/ 3.281
+
+#Question 2 
+#Answered on pdf
+
+#Question 3
+#which max gives location of max value in the vector of Length 
+#Then the entire row of the peak with the longest round trip is stored in longest 
+#round trip 
+longest_Round_Trip <- highPeaks[which.max(Length), ]
 
 
 
