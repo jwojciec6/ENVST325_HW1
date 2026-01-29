@@ -29,16 +29,21 @@ Temp_F <- (Temp_C *9/5) + 32
 
 #Question 1
 #Convert the Elevation from ft to m
-Elev_m <- Elev/ 3.281
+Elev_m <- Elev/ 3.2814
+print(Elev_m)
 
 #Question 2 
 #Answered on pdf
 
 #Question 3
-#which max gives location of max value in the vector of Length 
-#Then the entire row of the peak with the longest round trip is stored in longest 
-#round trip 
-longest_Round_Trip <- highPeaks[which.max(Length), ]
+#prints the second row of the data frame that contains the longest round trip
+longest_Round_Trip <- highPeaks[2, ]
+
+#Question 4
+
+#saved script and copied git hub link for final pdf submission 
+
+
 
 
 
